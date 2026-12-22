@@ -1,0 +1,23 @@
+# Environments & secrets
+.env
+.venv/
+venv/
+env/
+
+# Python artifacts
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# Runtime logs & generated exports
+data/*.csv
+data/*.txt
+outputs/*
+!outputs/.gitkeep
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

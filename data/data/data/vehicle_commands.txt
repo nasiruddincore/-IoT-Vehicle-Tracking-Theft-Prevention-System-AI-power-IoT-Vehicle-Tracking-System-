@@ -1,0 +1,2 @@
+timestamp,device_id,latitude,longitude,speed_kmh,fuel_level,engine_state,distance_m,theft_alert,maps_url
+2026-12-22 08:20:00,VEHICLE-GPS-01,30.901000,75.857300,0.00,84.0,UNLOCKED,0.0,OK,https://maps.google.com/?q=30.901000,75.857300
